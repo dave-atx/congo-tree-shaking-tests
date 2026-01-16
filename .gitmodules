@@ -1,0 +1,4 @@
+[submodule "themes/congo"]
+	path = themes/congo
+	url = https://github.com/dave-atx/congo.git
+	branch = feature/oklch-color-optimization
